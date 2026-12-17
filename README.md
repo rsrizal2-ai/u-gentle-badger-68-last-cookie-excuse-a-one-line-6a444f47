@@ -1,15 +1,15 @@
-# Peace Treaty Signed in Crumbs
+# I Ate the Evidence, Signed in Crumbs
 
 [![make.fun · u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47](https://make.fun/badge/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47.svg)](https://make.fun/bounty/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47)
 [![rank](https://make.fun/badge/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47/rsrizal2-ai/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47/rank.svg)](https://make.fun/bounty/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47)
 [![reward](https://make.fun/badge/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47/rsrizal2-ai/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47/reward.svg)](https://make.fun/bounty/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47)
 
-One funny line, under 120 characters: the excuse for eating the last Christmas cookie. An entry for make.fun's bounty [u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47](https://make.fun/bounty/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47).
+One funny line, under 120 characters: the excuse for eating the last Christmas cookie — a denial that confesses, with the punch on the final word. An entry for make.fun's bounty [u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47](https://make.fun/bounty/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47).
 
 ## The entry
 
 ```
-I ate the last cookie to stop a family war — a Christmas peace treaty, signed in crumbs.
+I didn't steal the last Christmas cookie — I ate the evidence before it could start a family war, signed in crumbs.
 ```
 
 ## Run it
