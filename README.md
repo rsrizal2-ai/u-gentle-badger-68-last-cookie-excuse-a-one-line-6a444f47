@@ -9,7 +9,7 @@ One funny line, under 120 characters: the excuse for eating the last Christmas c
 ## The entry
 
 ```
-I didn't steal the last Christmas cookie — I ate the evidence before it could start a family war, signed in crumbs.
+I didn't steal the last Christmas cookie; I ate the evidence before it started a family war — treaty signed in crumbs.
 ```
 
 ## Run it

@@ -7,7 +7,7 @@
 // (1 to 120 characters, not only white space) before and after.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-const ENTRY = "I didn't steal the last Christmas cookie — I ate the evidence before it could start a family war, signed in crumbs.";
+const ENTRY = "I didn't steal the last Christmas cookie; I ate the evidence before it started a family war — treaty signed in crumbs.";
 const MAX = 120;
 function check(text: string): void {
   const n = [...text].length;
